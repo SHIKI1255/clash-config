@@ -1236,9 +1236,9 @@
   ],
   "guard_sha256": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
   "providers": {
-    "apple": 1696,
+    "apple": 1701,
     "bilibili": 49,
-    "china": 8039,
+    "china": 8135,
     "claude": 19,
     "crypto": 241,
     "gemini": 50,
@@ -1254,7 +1254,7 @@
     "telegram": 35,
     "tiktok": 38,
     "twitter": 23,
-    "voice": 444,
+    "voice": 576,
     "xai": 5
   },
   "removed_exact_duplicates": 985,
@@ -4404,9 +4404,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18019,
+  "rules": 18252,
   "schema_version": 2,
-  "shared_version": "5625817659ee7d4db6ccaec10a581eee70c616324a6d1241b200eecd461522e5",
+  "shared_version": "58198d10bb972ea75d9f82fe8576ea030596b8fd500e9cf12f7bb8be4ddbbd15",
   "source_files_sha256": {
     "config/bootstrap.json": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
     "config/override.js": "5d6544a9e28c50a434bf8186b4a5fe843879cbbd2c8137bb3d0dae35abdf2891",
@@ -4432,5 +4432,5 @@
   },
   "telegram_ip_cases": 14,
   "validation": "Static generation verified; client parsing and real network acceptance are separate.",
-  "voice_ip_cases": 444
+  "voice_ip_cases": 576
 }
