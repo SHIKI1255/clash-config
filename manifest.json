@@ -1245,16 +1245,16 @@
     "github": 61,
     "google": 894,
     "microsoft": 742,
-    "openai": 21,
+    "openai": 23,
     "personal_direct": 24,
     "personal_proxy": 55,
-    "proxy": 5498,
+    "proxy": 5501,
     "steam": 41,
     "steam_cn": 20,
     "telegram": 35,
     "tiktok": 38,
     "twitter": 23,
-    "voice": 576,
+    "voice": 594,
     "xai": 5
   },
   "removed_exact_duplicates": 985,
@@ -4404,9 +4404,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18275,
+  "rules": 18298,
   "schema_version": 2,
-  "shared_version": "2cc63e0c6f09ba6856340163db4204d89f48eb7987232a5a8f7b4df541d0040f",
+  "shared_version": "a3d307808a34b6f698651f40f5bf3966064dfe9dc653ab1e5f9bcad798754346",
   "source_files_sha256": {
     "config/bootstrap.json": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
     "config/override.js": "5d6544a9e28c50a434bf8186b4a5fe843879cbbd2c8137bb3d0dae35abdf2891",
@@ -4432,5 +4432,5 @@
   },
   "telegram_ip_cases": 14,
   "validation": "Static generation verified; client parsing and real network acceptance are separate.",
-  "voice_ip_cases": 576
+  "voice_ip_cases": 594
 }
