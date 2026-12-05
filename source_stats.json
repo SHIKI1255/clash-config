@@ -4,7 +4,7 @@
     "bilibili": 49,
     "china": 8158,
     "claude": 19,
-    "crypto": 241,
+    "crypto": 245,
     "gemini": 50,
     "github": 61,
     "google": 894,
@@ -21,6 +21,6 @@
     "voice": 594,
     "xai": 5
   },
-  "rules": 18298,
-  "shared_version": "a3d307808a34b6f698651f40f5bf3966064dfe9dc653ab1e5f9bcad798754346"
+  "rules": 18302,
+  "shared_version": "b485b9c9895c2bffef3c603a0cbd51db030aa1d9c6a5b97ec02d48f71ce65ab7"
 }
