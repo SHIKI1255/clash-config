@@ -18,9 +18,9 @@
     "telegram": 35,
     "tiktok": 38,
     "twitter": 23,
-    "voice": 594,
+    "voice": 603,
     "xai": 5
   },
-  "rules": 18302,
-  "shared_version": "b485b9c9895c2bffef3c603a0cbd51db030aa1d9c6a5b97ec02d48f71ce65ab7"
+  "rules": 18311,
+  "shared_version": "429da1794ca25d510a59ab3c3ef3601478c82d239b205ca69af16f9ad352180c"
 }
