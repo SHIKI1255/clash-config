@@ -1254,7 +1254,7 @@
     "telegram": 35,
     "tiktok": 38,
     "twitter": 23,
-    "voice": 829,
+    "voice": 849,
     "xai": 5
   },
   "removed_exact_duplicates": 985,
@@ -4404,9 +4404,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18537,
+  "rules": 18557,
   "schema_version": 2,
-  "shared_version": "404f6ac62e3e5373e27d5c1282a2170696bbd856c2d2a665722b9ceb18a54527",
+  "shared_version": "2b05b0420ed322507b808a3809861457d0ca04a046fb4ba92ed55f26161319c4",
   "source_files_sha256": {
     "config/bootstrap.json": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
     "config/override.js": "5d6544a9e28c50a434bf8186b4a5fe843879cbbd2c8137bb3d0dae35abdf2891",
@@ -4432,5 +4432,5 @@
   },
   "telegram_ip_cases": 14,
   "validation": "Static generation verified; client parsing and real network acceptance are separate.",
-  "voice_ip_cases": 829
+  "voice_ip_cases": 849
 }
