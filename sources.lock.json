@@ -1,9 +1,9 @@
 {
   "schema_version": 3,
-  "shared_version": "eb8396a4e499755229f5151c52de8b1ec11fec268eac26f4bb9ca7be8c78a8bb",
+  "shared_version": "404f6ac62e3e5373e27d5c1282a2170696bbd856c2d2a665722b9ceb18a54527",
   "upstreams": {
     "metacubex": {
-      "commit": "c553b50afc57bf5f5acac6d4ac5005bd01d8f506",
+      "commit": "a4ac10c69c02e092ed212130f26689296a1df718",
       "license": "GPL-3.0",
       "license_commit": "4178770badecb1b349fbcd62c737e0d7a2079729",
       "license_ref": "master",
