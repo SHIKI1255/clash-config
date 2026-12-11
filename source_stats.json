@@ -2,7 +2,7 @@
   "providers": {
     "apple": 1701,
     "bilibili": 49,
-    "china": 8156,
+    "china": 8157,
     "claude": 19,
     "crypto": 245,
     "gemini": 50,
@@ -21,6 +21,6 @@
     "voice": 871,
     "xai": 5
   },
-  "rules": 18577,
-  "shared_version": "3b23d0913c5dd1cda221ef03e58e6cd036bbc31a1c484fa36c7215c35b70072e"
+  "rules": 18578,
+  "shared_version": "864ebe216673abf07c076bc7d446094f811a0952f95ad5d320ae61a25be4118a"
 }
