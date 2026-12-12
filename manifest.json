@@ -1248,13 +1248,13 @@
     "openai": 23,
     "personal_direct": 24,
     "personal_proxy": 55,
-    "proxy": 5501,
+    "proxy": 5503,
     "steam": 41,
     "steam_cn": 20,
     "telegram": 35,
     "tiktok": 38,
     "twitter": 23,
-    "voice": 871,
+    "voice": 859,
     "xai": 5
   },
   "removed_exact_duplicates": 985,
@@ -4404,9 +4404,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18578,
+  "rules": 18568,
   "schema_version": 2,
-  "shared_version": "864ebe216673abf07c076bc7d446094f811a0952f95ad5d320ae61a25be4118a",
+  "shared_version": "53d0aaaffed5277b51fca4776aff260a0c07e908369e5d0346d9fdd9cfc18be7",
   "source_files_sha256": {
     "config/bootstrap.json": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
     "config/override.js": "5d6544a9e28c50a434bf8186b4a5fe843879cbbd2c8137bb3d0dae35abdf2891",
@@ -4432,5 +4432,5 @@
   },
   "telegram_ip_cases": 14,
   "validation": "Static generation verified; client parsing and real network acceptance are separate.",
-  "voice_ip_cases": 871
+  "voice_ip_cases": 859
 }
