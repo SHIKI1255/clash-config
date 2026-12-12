@@ -1,10 +1,10 @@
 {
-  "checked_at_utc": "2026-11-11T18:43:33Z",
+  "checked_at_utc": "2026-12-12T03:56:51Z",
   "note": "Maintenance activity only; failed validation never authorizes a release.",
   "publication_result": "success",
-  "published_release_commit": "5059eef911e08798047dc72c0fbf3df5d932697f",
-  "run_url": "https://github.com/SHIKI1255/clash-config/actions/runs/43080235073",
+  "published_release_commit": "30d01cb9f09cd625d3ae16dfbec463623a206ba7",
+  "run_url": "https://github.com/SHIKI1255/clash-config/actions/runs/48927859726",
   "schema_version": 1,
-  "source_commit": "dd9d02428595b97c6d41bdf5c03c69bc1f284147",
+  "source_commit": "4ed3ff580665d5c29452e3525c979a2c0942a2a8",
   "validation_result": "success"
 }
