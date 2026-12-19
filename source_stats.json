@@ -2,7 +2,7 @@
   "providers": {
     "apple": 1703,
     "bilibili": 49,
-    "china": 8159,
+    "china": 8161,
     "claude": 19,
     "crypto": 245,
     "gemini": 58,
@@ -12,7 +12,7 @@
     "openai": 24,
     "personal_direct": 24,
     "personal_proxy": 55,
-    "proxy": 5506,
+    "proxy": 5541,
     "steam": 41,
     "steam_cn": 20,
     "telegram": 35,
@@ -21,6 +21,6 @@
     "voice": 859,
     "xai": 5
   },
-  "rules": 18585,
-  "shared_version": "b46b2083cb078e235b757c667cfababbc2be57cab18fbbbf577e597556a3e662"
+  "rules": 18622,
+  "shared_version": "52eeea4c69938a2bd90a1dfc0fb8cdf227770c646825e069adbb0bc2de3a9a1b"
 }
