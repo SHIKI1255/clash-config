@@ -1238,7 +1238,7 @@
   "providers": {
     "apple": 1703,
     "bilibili": 49,
-    "china": 8161,
+    "china": 8168,
     "claude": 19,
     "crypto": 245,
     "gemini": 58,
@@ -4404,9 +4404,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18622,
+  "rules": 18629,
   "schema_version": 2,
-  "shared_version": "52eeea4c69938a2bd90a1dfc0fb8cdf227770c646825e069adbb0bc2de3a9a1b",
+  "shared_version": "d51288838c47d243a04575de14ac12d25e3fed89c340b6f9479cb184704ad322",
   "source_files_sha256": {
     "config/bootstrap.json": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
     "config/override.js": "5d6544a9e28c50a434bf8186b4a5fe843879cbbd2c8137bb3d0dae35abdf2891",
