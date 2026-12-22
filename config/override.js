@@ -92,7 +92,7 @@ function main(config, profileName) {
     const values = nodeResolvers(value);
     if (values.length) nodePolicy[key] = values;
   });
-  const clean = xs => list(xs).filter(s => typeof s === 'string' && !s.includes('checkout.mzxnyysm.com') &&
+  const clean = xs => list(xs).filter(s => typeof s === 'string' &&
     (!s.startsWith('rule-set:') || s === 'rule-set:shiki_personal_direct'));
   const dynamicDirect = 'rule-set:shiki_personal_direct';
   const ips = baseline.filter(r => r.startsWith('IP-CIDR,')).map(r => r.split(',')[1]);

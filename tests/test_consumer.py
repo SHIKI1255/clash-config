@@ -120,3 +120,17 @@ class ClashAdapter(unittest.TestCase):
                 ftc.select_core_asset(bad, 'darwin', 'arm64')
         with self.assertRaises(d.BuildError):
             ftc.select_core_asset(fake_release('v1.19.34'), 'win32', 'x86_64')
+
+    def test_render_rejects_retired_placeholder_resources(self):
+        contract = json.loads((b.ROOT/'config/shared.json').read_text(encoding='utf-8'))
+        guard = json.loads((b.ROOT/'config/bootstrap.json').read_text(encoding='utf-8'))
+        rules = {p['id']: '# fixture\nDOMAIN,example.com\n' for p in contract['providers']}
+        payload = {'platforms': {'clash': {'providers': contract['providers'], 'guard': guard, 'rules': dict(rules)}}}
+        files = r.render(b.ROOT, 'clash', payload, contract)
+        self.assertEqual({k for k in files if k.startswith('rules/')},
+                         {f"rules/{p['id']}.list" for p in contract['providers']})
+        for retired in ('apple_domains', 'proxy_domains', 'china_domains', 'copilot'):
+            bad = copy.deepcopy(payload)
+            bad['platforms']['clash']['rules'][retired] = '# retired\n'
+            with self.assertRaisesRegex(d.BuildError, 'Resource inventory changed'):
+                r.render(b.ROOT, 'clash', bad, contract)

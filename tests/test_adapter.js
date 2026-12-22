@@ -32,8 +32,8 @@ function fixture(name) {
     'rule-providers': {Vendor: {type: 'http', behavior: 'classical', url: 'https://example.invalid/rules'}},
     rules: ['RULE-SET,Vendor,Microsoft', 'MATCH,' + name],
     dns: {'proxy-server-nameserver': ['https://doh.pub/dns-query'],
-      'nameserver-policy': {'entry.example': '223.5.5.5', '+.checkout.mzxnyysm.com': '223.5.5.5'},
-      'fake-ip-filter': ['+.provider.example', '+.checkout.mzxnyysm.com']}};
+      'nameserver-policy': {'entry.example': '223.5.5.5', '+.unrelated.example': '223.5.5.5'},
+      'fake-ip-filter': ['+.provider.example', 'rule-set:Vendor']}};
 }
 let count = 0;
 function test(name, fn) { fn(); count++; }
@@ -46,7 +46,7 @@ for (const name of ['GeekSpeed极客加速器', '雪橇云']) {
     assert.deepEqual(c['proxy-groups'].map(g => g.name), [name, 'Auto']);
     assert.equal(c.rules.at(-1), 'MATCH,' + name);
     assert.equal(JSON.stringify(c).includes('Vendor'), false);
-    assert.equal(JSON.stringify(c).includes('checkout.mzxnyysm.com'), false);
+    assert.equal(JSON.stringify(c).includes('unrelated.example'), false);
     assert.equal(JSON.stringify(c).includes('#PROXY'), false);
     assert.equal(c.dns.nameserver.every(s => s.endsWith('#' + name)), true);
     assert.equal(Object.values(c['rule-providers']).every(p => p.proxy === name), true);
