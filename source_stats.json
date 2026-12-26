@@ -12,7 +12,7 @@
     "openai": 24,
     "personal_direct": 24,
     "personal_proxy": 55,
-    "proxy": 5543,
+    "proxy": 5544,
     "steam": 41,
     "steam_cn": 20,
     "telegram": 35,
@@ -21,6 +21,6 @@
     "voice": 859,
     "xai": 5
   },
-  "rules": 18637,
-  "shared_version": "c9a4c5d7df78c35ad232e2fd86a125eb244094f55b7f16e2c75ee719d933870a"
+  "rules": 18638,
+  "shared_version": "42f46aef90cab39a226554f3c73f1f56680a49e6f30e75e94ac3283b2a1d24f6"
 }
