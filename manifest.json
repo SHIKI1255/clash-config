@@ -1248,7 +1248,7 @@
     "openai": 24,
     "personal_direct": 24,
     "personal_proxy": 55,
-    "proxy": 5544,
+    "proxy": 5584,
     "steam": 41,
     "steam_cn": 20,
     "telegram": 35,
@@ -4404,9 +4404,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18638,
+  "rules": 18678,
   "schema_version": 2,
-  "shared_version": "42f46aef90cab39a226554f3c73f1f56680a49e6f30e75e94ac3283b2a1d24f6",
+  "shared_version": "44901906963d006ee2f4120bf4ffb2ed16a6e7686021d7fd0247da576f05ac44",
   "source_files_sha256": {
     "config/bootstrap.json": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
     "config/override.js": "52c1ef3fd7e7473264961345f1d2ad4c589f51ad9f43cf016526c3e8dfe1dadb",
