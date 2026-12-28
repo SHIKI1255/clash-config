@@ -1241,9 +1241,9 @@
     "china": 8170,
     "claude": 19,
     "crypto": 246,
-    "gemini": 61,
+    "gemini": 63,
     "github": 61,
-    "google": 895,
+    "google": 910,
     "microsoft": 742,
     "openai": 24,
     "personal_direct": 24,
@@ -1251,13 +1251,13 @@
     "proxy": 5584,
     "steam": 41,
     "steam_cn": 20,
-    "telegram": 35,
+    "telegram": 36,
     "tiktok": 38,
     "twitter": 23,
     "voice": 859,
     "xai": 5
   },
-  "removed_exact_duplicates": 1001,
+  "removed_exact_duplicates": 1019,
   "routing_cases": [
     {
       "actual": {
@@ -4404,9 +4404,9 @@
       "policy": "PROXY"
     }
   ],
-  "rules": 18678,
+  "rules": 18696,
   "schema_version": 2,
-  "shared_version": "44901906963d006ee2f4120bf4ffb2ed16a6e7686021d7fd0247da576f05ac44",
+  "shared_version": "184c5a08e36745490108b91f41c1cd182f1ee1a1892d44a4c3acaa0f0df729c1",
   "source_files_sha256": {
     "config/bootstrap.json": "5f834887b0a8ceccef89682902d0197255f3f037619182770f7ddde51e313574",
     "config/override.js": "52c1ef3fd7e7473264961345f1d2ad4c589f51ad9f43cf016526c3e8dfe1dadb",

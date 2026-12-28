@@ -5,9 +5,9 @@
     "china": 8170,
     "claude": 19,
     "crypto": 246,
-    "gemini": 61,
+    "gemini": 63,
     "github": 61,
-    "google": 895,
+    "google": 910,
     "microsoft": 742,
     "openai": 24,
     "personal_direct": 24,
@@ -15,12 +15,12 @@
     "proxy": 5584,
     "steam": 41,
     "steam_cn": 20,
-    "telegram": 35,
+    "telegram": 36,
     "tiktok": 38,
     "twitter": 23,
     "voice": 859,
     "xai": 5
   },
-  "rules": 18678,
-  "shared_version": "44901906963d006ee2f4120bf4ffb2ed16a6e7686021d7fd0247da576f05ac44"
+  "rules": 18696,
+  "shared_version": "184c5a08e36745490108b91f41c1cd182f1ee1a1892d44a4c3acaa0f0df729c1"
 }
