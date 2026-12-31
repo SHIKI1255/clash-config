@@ -1,6 +1,6 @@
 {
-  "bundle_sha256": "201619ebf4fdef3a653a8e82b3a80ee1a116b3b06563872eef648dc1002b7441",
+  "bundle_sha256": "cdcf94aa8f0bc809ed31f80a9d2d37e5694bdf1c8783b8e757c7c33385cec26b",
   "schema_version": 1,
-  "shared_release": "751c78cef1288257c7bed6daedc9399cc453c64d",
-  "shared_version": "a35f555873abc14c6d4689411b467917b205691b2d6fec2ab9fb20b74f64d33e"
+  "shared_release": "8a2575517f15ba3faef3a13263e45bd395df43cb",
+  "shared_version": "535ca8990a65e88b8e1bcc37aba64f9eb984478c7d71068f5364c404fce406fc"
 }

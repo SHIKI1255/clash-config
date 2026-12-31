@@ -1439,7 +1439,6 @@ DOMAIN-SUFFIX,goodreads.com
 DOMAIN-SUFFIX,goofind.com
 DOMAIN-SUFFIX,google.ac
 DOMAIN-SUFFIX,google.af
-DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,google.cn
 DOMAIN-SUFFIX,google.com.nf
 DOMAIN-SUFFIX,google.eu
@@ -1452,7 +1451,6 @@ DOMAIN-SUFFIX,google.us
 DOMAIN-SUFFIX,google.vn
 DOMAIN-SUFFIX,googleartproject.com
 DOMAIN-SUFFIX,googlechinawebmaster.com
-DOMAIN-SUFFIX,googlegroups.com
 DOMAIN-SUFFIX,googlehosted.com
 DOMAIN-SUFFIX,googleideas.com
 DOMAIN-SUFFIX,googleinsidesearch.com
@@ -4616,6 +4614,7 @@ DOMAIN-SUFFIX,vkpay.io
 DOMAIN-SUFFIX,vkpay.ru
 DOMAIN-SUFFIX,fansly.com
 DOMAIN-SUFFIX,onlyfans.com
+DOMAIN-SUFFIX,utopia.cool
 DOMAIN-SUFFIX,clubhouse.com
 DOMAIN-SUFFIX,dis.gd
 DOMAIN-SUFFIX,discord.co
@@ -4796,8 +4795,8 @@ DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,canonical.com
 DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,ecr.aws
-DOMAIN-SUFFIX,mcr.microsoft.com
 DOMAIN-SUFFIX,quay.io
+DOMAIN-SUFFIX,mcr.microsoft.com
 DOMAIN-SUFFIX,registry.gitlab.com
 DOMAIN-SUFFIX,registry.k8s.io
 DOMAIN-SUFFIX,codeberg.org
@@ -5263,6 +5262,7 @@ DOMAIN-SUFFIX,piwheels.org
 DOMAIN-SUFFIX,plasma-mobile.org
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,r-project.org
 DOMAIN-SUFFIX,raspberrypi.org
 DOMAIN-SUFFIX,raspbian.org
